@@ -1,3 +1,7 @@
+/**
+ * Segment Tree with lazy propagation for range updates and range maximum queries.
+ */
+
 #include <algorithm>
 #include <bitset>
 #include <cmath>
